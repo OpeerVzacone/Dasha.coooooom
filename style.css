@@ -1,0 +1,37 @@
+.header {
+    padding: 300px 10px 10px 250px;
+}
+.header__conatiner {
+    max-width: 0px;
+    background-color: blueviolet;
+    margin-inline:250px;
+}
+.header__nav {
+    display: flex;
+    justify-content: space-between;
+}
+.header__list {
+    display: flex;
+    list-style: none;
+    gap: 70px;
+}
+.header__list-link {
+    font-weight: 700;
+}
+a {
+    text-decoration: none;
+}
+.header__button, .hero__button {
+    font-weight: 700;
+    font-family: 60px;
+}
+.header__conatiner{
+    position: relative;
+}
+
+.hero__image {
+    position: absolute;
+    top: 750px;
+    right: 1200px;
+}
+
